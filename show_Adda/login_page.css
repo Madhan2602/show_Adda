@@ -1,25 +1,12 @@
  body {
         
-  /* Set the background image */
-  background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20210902/pngtree-movie-film-strip-black-minimalist-background-image_784562.jpg'); /* Replace with your actual image path or URL */
-
-  /* Ensure the background doesn't repeat */
+  background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20210902/pngtree-movie-film-strip-black-minimalist-background-image_784562.jpg'); 
   background-repeat: no-repeat;
-
-  /* Scale the background image to cover the entire viewport */
   background-size: cover;
-
-  /* Center the image both vertically and horizontally */
   background-position: center center;
-
-  /* keeps the background static when scrolling */
   background-attachment: fixed;
-
-  /* Ensure the body spans the full height of the browser screen */
   min-height: 100vh;
   margin: 0;
-  
-  /* Flexbox/Grid (Optional): To help center your login card perfectly */
   display: flex;
   justify-content: center;
   align-items: center;
