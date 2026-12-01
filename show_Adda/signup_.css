@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Roboto;
+}
+
+body {
+  background-image: url('https://img.magnific.com/free-vector/shiny-film-negative-cinema-background-with-text-space_1017-52787.jpg?semt=ais_hybrid&w=740&q=80'); 
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  background-color: #ffffff;
+  width: 380px;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin-bottom: 24px;
+  color: #222222;
+  font-size: 26px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.auth-card input:focus {
+  outline: none;
+  border-color: #6e26b5;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 12px;
+  background-color: #961019;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.auth-card button:hover {
+  background-color: #9cc534;
+}
+
+.switch-link {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #da0e0e;
+}
+
+.switch-link a {
+  color: #13e01a;
+  text-decoration: none;
+  font-weight: bold;
+}
