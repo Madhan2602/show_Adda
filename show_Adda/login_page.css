@@ -1,14 +1,29 @@
  body {
-            margin: 0;
-            padding: 0;
-            font-family: Roboto, Arial, sans-serif;
-            background: #f2f2f2;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background-image: url('https://pngtree.com/free-backgrounds-photos/red-movie-ticket');
-            background-size: cover;
+        
+  /* Set the background image */
+  background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20210902/pngtree-movie-film-strip-black-minimalist-background-image_784562.jpg'); /* Replace with your actual image path or URL */
+
+  /* Ensure the background doesn't repeat */
+  background-repeat: no-repeat;
+
+  /* Scale the background image to cover the entire viewport */
+  background-size: cover;
+
+  /* Center the image both vertically and horizontally */
+  background-position: center center;
+
+  /* keeps the background static when scrolling */
+  background-attachment: fixed;
+
+  /* Ensure the body spans the full height of the browser screen */
+  min-height: 100vh;
+  margin: 0;
+  
+  /* Flexbox/Grid (Optional): To help center your login card perfectly */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
             
 
         .login-box {
@@ -19,7 +34,7 @@
             text-align: center;
             box-shadow: 0 15px 25px rgba(0,0,0,.2);
             border-radius: 10px;
-        }
+            
            
         }
 
@@ -39,8 +54,8 @@
 
         .btn {
             width: 100%;
-            background: #4caf50;
-            color: #fff;
+            background: #f0ec19d6;
+            color: #0a0000;
             padding: 10px;
             margin: 10px 0;
             border: none;
@@ -50,5 +65,6 @@
         }
 
         .btn:hover {
-            background: #d30a0a;
+            color: #fff;
+            background: #040000;
         }
