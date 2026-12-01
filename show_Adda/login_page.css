@@ -1,0 +1,54 @@
+ body {
+            margin: 0;
+            padding: 0;
+            font-family: Roboto, Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-image: url('https://pngtree.com/free-backgrounds-photos/red-movie-ticket');
+            background-size: cover;
+            
+
+        .login-box {
+            width: 300px;
+            padding: 40px;
+            position: relative;
+            background: #fff;
+            text-align: center;
+            box-shadow: 0 15px 25px rgba(0,0,0,.2);
+            border-radius: 10px;
+        }
+           
+        }
+
+        .login-box h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .user_data {
+            width: 100%;
+            padding: 10px 15px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .btn {
+            width: 100%;
+            background: #4caf50;
+            color: #fff;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: #d30a0a;
+        }
