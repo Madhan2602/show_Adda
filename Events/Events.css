@@ -1,0 +1,78 @@
+a{
+      text-decoration:none;
+      color:#ffffff;
+}
+.Eventsheader{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #0a0a0c;
+    color: #ffffff;
+    border-bottom: 1px solid #27272a;
+}
+.location{
+    color: #a1a1aa;
+    font-size: 18px;
+}
+.events{
+    background-color: #0d0d0f;
+    color: #ffffff;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 35px 40px;
+    text-align:center;
+}
+.musicimage{
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius:8px;
+}
+.comedyimage{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius:8px;
+}
+.Touristimage{
+     width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius:8px;
+}
+.Festiveimage{
+     width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius:8px;
+}
+.amusementimage{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius:8px;
+}
+.workshopimage{
+     width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius:8px;
+}
+.playimage{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius:8px;
+}
+.kidsimage{
+     width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius:8px;
+}
+.events a:hover img{
+    transform:Scale(1.05);
+    transition:0.3s;
+    border-radius:8px;
+}
