@@ -1,13 +1,13 @@
 :root {
-  --bg-dark: #0d0d0f;        /* Matte Black Background */
-  --bg-card: #16161a;        /* Elevated Card Surface */
-  --bg-nav: #0a0a0c;         /* Deep Black Navbar & Footer */
-  --primary: #d4af37;        /* Metallic Gold (Buttons & Highlights) */
-  --primary-hover: #e6c352;  /* Bright Gold Hover */
-  --text-main: #ffffff;      /* Crisp White Headings & Text */
-  --text-muted: #a1a1aa;     /* Soft Gray Metadata */
-  --text-on-gold: #0d0d0f;   /* Black Text Inside Gold Buttons */
-  --border-color: #27272a;   /* Subtle Dark Borders */
+  --bg-dark: #0d0d0f;        
+  --bg-card: #16161a;       
+  --bg-nav: #0a0a0c;        
+  --primary: #d4af37;        
+  --primary-hover: #e6c352;  
+  --text-main: #ffffff;      
+  --text-muted: #a1a1aa;     
+  --text-on-gold: #0d0d0f;   
+  --border-color: #27272a;   
   --radius: 8px;
   --max-width: 1200px;
 }
