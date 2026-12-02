@@ -372,7 +372,6 @@ body{
   display: none;
 }
 
-/* tab 1 goes back to white, tab 5 turns red */
 #day5:target ~ .m1 .t1{
   background: white;
   color: #555;
@@ -393,3 +392,195 @@ body{
   color: white;
 }
 
+
+/* seats css */
+
+.e6{
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.e6:hover{
+  color: #e50914;
+}
+
+.d12{
+  text-align: right;
+}
+
+.d12 h1{
+  font-size: 18px;
+}
+
+.s2{
+  position: relative;
+  overflow-x: auto;
+  background: white;
+  border-radius: 14px;
+  padding: 18px 16px 8px;
+  text-align: center;
+  margin-bottom: 90px;
+}
+
+.s2 h3{
+  text-align: left;
+  font-size: 13px;
+  color: #555;
+  border-bottom: 1px solid #e5e5e5;
+  margin: 18px 0 10px;
+  padding-bottom: 4px;
+}
+
+.d13{
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: max-content;
+  margin: 0 auto 8px;
+}
+
+.sp8{
+  width: 20px;
+  font-weight: bold;
+  color: #888;
+}
+
+.sp9{
+  width: 28px;
+}
+
+.m1{
+  counter-reset: seats;
+}
+
+.c1:checked{
+  counter-increment: seats;
+}
+
+.sp13::after{
+  content: counter(seats);
+  font-weight: bold;
+}
+
+.c1{
+  position: absolute;
+}
+
+.b1{
+  width: 28px;
+  height: 28px;
+  font-size: 11px;
+  background: white;
+  color: #2e9e4f;
+  border: 1.5px solid #2e9e4f;
+  border-radius: 8px 8px 4px 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.b1:hover{
+  background: #e6f6ea;
+}
+
+.c1:checked + .b1{
+  background: #2e9e4f;
+  color: white;
+}
+
+.c1:focus-visible + .b1{
+  outline: 2px solid #14171f;
+}
+
+.b2{
+  width: 28px;
+  height: 28px;
+  font-size: 11px;
+  background: #e3e3e3;
+  color: #999;
+  border: 1.5px solid #ccc;
+  border-radius: 8px 8px 4px 4px;
+  cursor: not-allowed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.d14{
+  margin: 26px auto 14px;
+  width: 75%;
+  padding: 6px;
+  background: linear-gradient(#cfd6e4, white);
+  border-top: 4px solid #8a94a8;
+  border-radius: 20px 20px 0 0;
+  font-size: 11px;
+  color: #667;
+}
+
+.d15{
+  font-size: 13px;
+  color: #555;
+  padding: 6px 0 14px;
+}
+
+.sp10{
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  margin: 0 4px 0 10px;
+  background: white;
+  border: 1.5px solid #2e9e4f;
+}
+
+.sp11{
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  margin: 0 4px 0 10px;
+  background: #2e9e4f;
+  border: 1.5px solid #2e9e4f;
+}
+
+.sp12{
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  margin: 0 4px 0 10px;
+  background: #e3e3e3;
+  border: 1.5px solid #ccc;
+}
+
+.d16{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #14171f;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+}
+
+.e7, .e8{
+  background: #e50914;
+  color: white;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.e7:hover, .e8:hover{
+  background: #b8070f;
+}
+
+/* seats css */
