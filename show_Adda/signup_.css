@@ -1,76 +1,87 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: Arial, sans-serif;
+:root {
+  --bg-dark: #0d0d0f;        
+  --bg-card: #16161a;        
+  --bg-nav: #0a0a0c;         
+  --primary: #d4af37;       
+  --primary-hover: #e6c352;  
+  --text-main: #ffffff;      
+  --text-muted: #a1a1aa;     
+  --text-on-gold: #0d0d0f;   
+  --border-color: #27272a;   
+  --radius: 8px;
+  --max-width: 1200px;
 }
 
 body {
-  background-image: url('https://img.magnific.com/free-vector/shiny-film-negative-cinema-background-with-text-space_1017-52787.jpg?semt=ais_hybrid&w=740&q=80'); 
+  background-color: var(--bg-dark);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center center;
   background-attachment: fixed;
+  color: var(--text-main);
   min-height: 100vh;
+  margin: 0;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 .auth-card {
-  background-color: #ffffff;
-  width: 380px;
-  padding: 40px 30px;
-  border-radius: 10px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  width: 300px;
+  padding: 40px;
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
   text-align: center;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, .5);
+  border-radius: 10px;
 }
 
 .auth-card h2 {
-  margin-bottom: 24px;
-  color: #120321;
-  font-size: 26px;
+  margin-bottom: 20px;
+  color: var(--text-main);
 }
 
 .auth-card input {
   width: 100%;
-  padding: 12px 14px;
-  margin-bottom: 16px;
-  border: 1px solid #cccccc;
+  padding: 10px 15px;
+  margin: 10px 0;
+  background: var(--bg-dark);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
   border-radius: 5px;
-  font-size: 14px;
+  box-sizing: border-box;
 }
 
-.auth-card input:focus {
-  outline: none;
-  border-color: #5aeb4c;
+.auth-card input::placeholder {
+  color: var(--text-muted);
 }
 
 .auth-card button {
   width: 100%;
-  padding: 12px;
-  background-color: #df9f1f;
-  color: white;
+  background: var(--primary);
+  color: var(--text-on-gold);
+  padding: 10px;
+  margin: 10px 0;
   border: none;
   border-radius: 5px;
-  font-size: 16px;
   cursor: pointer;
-  margin-top: 6px;
+  font-size: 16px;
 }
 
 .auth-card button:hover {
-  background-color: #858823;
-  color: #1a0303;
+  color: var(--text-on-gold);
+  background: var(--primary-hover);
 }
 
 .switch-link {
-  margin-top: 18px;
-  font-size: 14px;
-  color: #1a0303;
+  color: var(--text-muted);
 }
 
 .switch-link a {
-  color: #10df74;
-  text-decoration: none;
-  font-weight: bold;
+  color: var(--primary);
+}
+
+.switch-link a:hover {
+  color: var(--primary-hover);
 }

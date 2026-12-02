@@ -1,57 +1,87 @@
- body {
-        
-  background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20210902/pngtree-movie-film-strip-black-minimalist-background-image_784562.jpg'); 
+:root {
+  --bg-dark: #0d0d0f;        /* Matte Black Background */
+  --bg-card: #16161a;        /* Elevated Card Surface */
+  --bg-nav: #0a0a0c;         /* Deep Black Navbar & Footer */
+  --primary: #d4af37;        /* Metallic Gold (Buttons & Highlights) */
+  --primary-hover: #e6c352;  /* Bright Gold Hover */
+  --text-main: #ffffff;      /* Crisp White Headings & Text */
+  --text-muted: #a1a1aa;     /* Soft Gray Metadata */
+  --text-on-gold: #0d0d0f;   /* Black Text Inside Gold Buttons */
+  --border-color: #27272a;   /* Subtle Dark Borders */
+  --radius: 8px;
+  --max-width: 1200px;
+}
+
+body {
+  background-color: var(--bg-dark);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center center;
   background-attachment: fixed;
+  color: var(--text-main);
   min-height: 100vh;
   margin: 0;
   display: flex;
   justify-content: center;
   align-items: center;
 }
-            
 
-        .login-box {
-            width: 300px;
-            padding: 40px;
-            position: relative;
-            background: #fff;
-            text-align: center;
-            box-shadow: 0 15px 25px rgba(0,0,0,.2);
-            border-radius: 10px;
-            
-           
-        }
+.login-box {
+  width: 300px;
+  padding: 40px;
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  text-align: center;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, .5);
+  border-radius: 10px;
+}
 
-        .login-box h2 {
-            margin-bottom: 20px;
-            color: #333;
-        }
+.login-box h2 {
+  margin-bottom: 20px;
+  color: var(--text-main);
+}
 
-        .user_data {
-            width: 100%;
-            padding: 10px 15px;
-            margin: 10px 0;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-            box-sizing: border-box;
-        }
+.user_data {
+  width: 100%;
+  padding: 10px 15px;
+  margin: 10px 0;
+  background: var(--bg-dark);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  box-sizing: border-box;
+}
 
-        .btn {
-            width: 100%;
-            background: #f0ec19d6;
-            color: #0a0000;
-            padding: 10px;
-            margin: 10px 0;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 16px;
-        }
+.user_data::placeholder {
+  color: var(--text-muted);
+}
 
-        .btn:hover {
-            color: #fff;
-            background: #040000;
-        }
+.btn {
+  width: 100%;
+  background: var(--primary);
+  color: var(--text-on-gold);
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  color: var(--text-on-gold);
+  background: var(--primary-hover);
+}
+
+.switch-link {
+  color: var(--text-muted);
+}
+
+.switch-link a {
+  color: var(--primary);
+}
+
+.switch-link a:hover {
+  color: var(--primary-hover);
+}

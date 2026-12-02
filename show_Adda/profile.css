@@ -1,0 +1,159 @@
+:root {
+  --bg-dark: #0d0d0f;        /* Matte Black Background */
+  --bg-card: #16161a;        /* Elevated Card Surface */
+  --bg-nav: #0a0a0c;         /* Deep Black Navbar & Footer */
+  --primary: #d4af37;        /* Metallic Gold (Buttons & Highlights) */
+  --primary-hover: #e6c352;  /* Bright Gold Hover */
+  --text-main: #ffffff;      /* Crisp White Headings & Text */
+  --text-muted: #a1a1aa;     /* Soft Gray Metadata */
+  --text-on-gold: #0d0d0f;   /* Black Text Inside Gold Buttons */
+  --border-color: #27272a;   /* Subtle Dark Borders */
+  --radius: 8px;
+  --max-width: 1200px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+    background-color: var(--bg-card);
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: var(--bg-nav);
+}
+
+.header h2 {
+    font-size: 24px;
+    color: var(--text-main);
+}
+
+.header p {
+    color: var(--text-muted);
+    margin-top: 8px;
+}
+
+.profile-icon {
+    width: 50px;
+    height: 50px;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+.whatsapp {
+    background-color: var(--bg-nav);
+    color: var(--text-main);
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.whatsapp div {
+    flex: 1;
+}
+
+.whatsapp p {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.whatsapp small {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+.item {
+    display: flex;
+    align-items: center;
+    padding: 17px 20px;
+    min-height: 75px;
+    border-bottom: 1px solid var(--border-color);
+    gap: 20px;
+    color: var(--text-main);
+    font-size: 17px;
+}
+
+.icon {
+    width: 25px;
+    font-size: 23px;
+    text-align: center;
+    color: var(--primary);
+}
+
+.item div {
+    flex: 1;
+}
+
+.item small {
+    display: block;
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.arrow {
+    font-size: 24px;
+    color: var(--text-muted);
+}
+
+.rewards {
+    background-color: var(--bg-nav);
+}
+
+.tag {
+    background-color: var(--primary);
+    color: var(--text-on-gold);
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.logout {
+    padding: 15px 12px;
+}
+
+.logout button {
+    width: 100%;
+    padding: 17px;
+    background-color: var(--primary);
+    color: var(--text-on-gold);
+    border: 1px solid var(--primary);
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.logout button:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+    color: var(--text-on-gold);
+}
+@media (max-width: 450px) {
+    .container {
+        width: 100%;
+    }
+
+    .item {
+        padding: 17px 20px;
+    }
+}
