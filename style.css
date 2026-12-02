@@ -20,7 +20,6 @@ body{
   gap: 16px;
   position: sticky;
   top: 0;
-  z-index: 10;
 }
 
 .hd1 h1{
@@ -92,7 +91,7 @@ body{
   font-size: 12px;
 }
 
-.e1 b{
+.e1 p{
   font-size: 18px;
   color: #222;
 }
@@ -107,9 +106,10 @@ body{
   border-color: #e50914;
 }
 
-.t1 b{
+.t1 p{
   color: white;
 }
+
 .d2{
   display: flex;
   gap: 8px;
@@ -169,4 +169,91 @@ body{
   border-radius: 50%;
   margin: 0 4px 0 10px;
   background: #b5b5b5;
+}
+
+
+.a1{
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 16px;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  border-left: 5px solid #e50914;
+}
+
+.d10{
+  flex: 1 1 230px;
+}
+
+.d10 h3{
+  font-size: 17px;
+}
+
+.d10 p{
+  color: #777;
+  font-size: 13px;
+  margin: 4px 0 10px;
+}
+
+.sp6{
+  display: inline-block;
+  font-size: 11px;
+  background: #eef0ff;
+  color: #3b3f7a;
+  padding: 3px 9px;
+  border-radius: 10px;
+  margin: 0 4px 4px 0;
+}
+
+.d11{
+  flex: 2 1 300px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.e4{
+  padding: 9px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  background: white;
+  color: #2e9e4f;
+  border: 1.5px solid #2e9e4f;
+}
+
+.e4:hover{
+  background: #2e9e4f;
+  color: white;
+}
+
+.e5{
+  padding: 9px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  background: white;
+  color: #f08c00;
+  border: 1.5px solid #f08c00;
+}
+
+.e5:hover{
+  background: #f08c00;
+  color: white;
+}
+
+.sp7{
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  background: #f6f6f6;
+  color: #b5b5b5;
+  border: 1.5px solid #ddd;
+  text-decoration: line-through;
 }
