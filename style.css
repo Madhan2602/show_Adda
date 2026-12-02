@@ -257,3 +257,139 @@ body{
   border: 1.5px solid #ddd;
   text-decoration: line-through;
 }
+
+
+.d6{
+  display: none;
+}
+
+#day2:target ~ .m1 .d6{
+  display: block;
+}
+
+#day2:target ~ .m1 .d5{
+  display: none;
+}
+
+#day2:target ~ .m1 .t1{
+  background: white;
+  color: #555;
+  border-color: #ddd;
+}
+
+#day2:target ~ .m1 .t1 p{
+  color: #222;
+}
+
+#day2:target ~ .m1 .t2{
+  background: #e50914;
+  color: white;
+  border-color: #e50914;
+}
+
+#day2:target ~ .m1 .t2 p{
+  color: white;
+}
+
+
+
+.d7{
+  display: none;
+}
+
+#day3:target ~ .m1 .d7{
+  display: block;
+}
+
+#day3:target ~ .m1 .d5{
+  display: none;
+}
+
+#day3:target ~ .m1 .t1{
+  background: white;
+  color: #555;
+  border-color: #ddd;
+}
+
+#day3:target ~ .m1 .t1 p{
+  color: #222;
+}
+
+#day3:target ~ .m1 .t3{
+  background: #e50914;
+  color: white;
+  border-color: #e50914;
+}
+
+#day3:target ~ .m1 .t3 p{
+  color: white;
+}
+
+
+
+.d8{
+  display: none;
+}
+
+#day4:target ~ .m1 .d8{
+  display: block;
+}
+
+#day4:target ~ .m1 .d5{
+  display: none;
+}
+
+#day4:target ~ .m1 .t1{
+  background: white;
+  color: #555;
+  border-color: #ddd;
+}
+
+#day4:target ~ .m1 .t1 p{
+  color: #222;
+}
+
+#day4:target ~ .m1 .t4{
+  background: #e50914;
+  color: white;
+  border-color: #e50914;
+}
+
+#day4:target ~ .m1 .t4 p{
+  color: white;
+}
+
+
+.d9 {
+  display: none;
+}
+
+#day5:target ~ .m1 .d9{
+  display: block;
+}
+
+#day5:target ~ .m1 .d5{
+  display: none;
+}
+
+/* tab 1 goes back to white, tab 5 turns red */
+#day5:target ~ .m1 .t1{
+  background: white;
+  color: #555;
+  border-color: #ddd;
+}
+
+#day5:target ~ .m1 .t1 p{
+  color: #222;
+}
+
+#day5:target ~ .m1 .t5{
+  background: #e50914;
+  color: white;
+  border-color: #e50914;
+}
+
+#day5:target ~ .m1 .t5 p{
+  color: white;
+}
+
