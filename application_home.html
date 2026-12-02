@@ -1,18 +1,167 @@
 <!DOCTYPE html>
 <html>
-  <head> 
+  <head>
     <link rel="stylesheet" href="application_home.css">
   </head>
   <body>
-    <header class = 'header'>
-        <img src = 'resources\logo.png' class = 'logo'>
-        <div class = 'nav'>
-            <p><a href = '#'>Home</a></p>
-            <p><a href = '#'>Movies</a></p>
-            <p><a href = '#'>Live Events</a></p>
-            <img src = 'resources\user-profile-logo.png' class = 'user-profile-logo'>
+    <header class="header">
+        <a href="application_home.html" class="logo-link">
+          <img src="resources/logo.png" alt="Show Adda Logo" class="logo">
+        </a>
+
+        <input type="checkbox" id="menu-toggle" hidden>
+        <label for="menu-toggle" class="hamburger" aria-label="Toggle Menu">&#9776;</label>
+
+        <nav class="nav">
+          <a href="application_home.html">Home</a>
+          <a href="#movies">Movies</a>
+          <a href="#events">Live Events</a>
+          <a href="#profile-modal" class="profile-link" aria-label="User Profile">
+            <img src="resources/user-profile-logo.png" alt="User Profile" class="user-profile-logo">
+          </a>
+        </nav>
+    </header>
+    <main>
+      <section class="banner-for-top-shows">
+        <input type="radio" name="hero-slider" id="top-movie" checked hidden>
+        <input type="radio" name="hero-slider" id="top-event" hidden>
+
+        <div class="slides-wrapper">
+
+          <article class="slide">
+            <video class="slide-bg" autoplay muted loop playsinline poster="resources/top-movie-banner.jpg">
+              <source src="resources/doomday.mp4" type="video/mp4">
+            </video>
+            <div class="slide-overlay"></div>
+
+            <div class="slide-content">
+              <span class="tag">#1 TOP MOVIE</span>
+              <h1 class="slide-title">Avengers: Doomsday</h1>
+              <p class="slide-meta">Super Heroes &bull; Action &bull; 2h 30m &bull; IMAX 3D</p>
+              <p class="slide-desc">The End Begins Here. Witness It on the Big Screen.</p>
+              <div class="slide-buttons">
+                <a href="pages/booking.html" class="btn-gold">Book Tickets</a>
+                <a href="pages/details.html" class="btn-outline">View Details</a>
+              </div>
+            </div>
+
+            <label for="top-event" class="slide-arrow arrow-right" title="Next: Top Event">&#10095;</label>
+          </article>
+
+          <article class="slide">
+            <img src="resources/Rockstar Ani.jpeg" alt="Anirudh Ravichander Live Concert" class="slide-bg">
+            <div class="slide-overlay"></div>
+
+            <div class="slide-content">
+              <span class="tag">#1 TOP LIVE EVENT</span>
+              <h1 class="slide-title">Anirudh Ravichander Live in Concert</h1>
+              <p class="slide-meta">Music Concert &bull; Gachibowli Stadium &bull; 7:00 PM</p>
+              <p class="slide-desc">An unforgettable open-air musical night with chart-topping hits live on stage.</p>
+              <div class="slide-buttons">
+                <a href="pages/booking.html" class="btn-gold">Book Passes</a>
+                <a href="pages/details.html" class="btn-outline">Event Details</a>
+              </div>
+            </div>
+
+            <label for="top-movie" class="slide-arrow arrow-left" title="Previous: Top Movie">&#10094;</label>
+          </article>
+
         </div>
 
-    </header>
+        <div class="slider-dots">
+          <label for="top-movie" class="dot dot-1"></label>
+          <label for="top-event" class="dot dot-2"></label>
+        </div>
+      </section>
+
+      <div class="content-wrap">
+      <section id="movies" class="content-section">
+        <div class="section-header">
+          <h2>Recommended Movies</h2>
+          <a href="pages/movies.html" class="see-all">See All &rarr;</a>
+        </div>
+
+        <div class="poster-grid">
+          <a href="pages/kalki.html" class="poster-card">
+            <div class="poster-media">
+              <img src="https://upload.wikimedia.org/wikipedia/en/1/1d/Sita_Ramam.jpg" alt="Sita ramam">
+            </div>
+            <h3 class="poster-title">Sita ramam</h3>
+          </a>
+
+          <a href="pages/devara.html" class="poster-card">
+            <div class="poster-media">
+              <img src="https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg" alt="Interstellar">
+            </div>
+            <h3 class="poster-title">Interstellar(IMAX)</h3>
+          </a>
+
+          <a href="pages/pushpa2.html" class="poster-card">
+            <div class="poster-media">
+              <img src="https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg" alt="3 idiots">
+            </div>
+            <h3 class="poster-title">3 idiots</h3>
+          </a>
+
+          <a href="pages/interstellar.html" class="poster-card">
+            <div class="poster-media">
+              <img src="https://upload.wikimedia.org/wikipedia/en/9/99/Manjummel_Boys_poster.jpg" alt="Manjummel Boys">
+            </div>
+            <h3 class="poster-title">Manjummel Boys</h3>
+          </a>
+        </div>
+      </section>
+
+      <section id="events" class="content-section">
+        <div class="section-header">
+          <h2>Recommended Live Events</h2>
+          <a href="pages/events.html" class="see-all">See All &rarr;</a>
+        </div>
+
+        <div class="poster-grid">
+          <a href="pages/event-arijit.html" class="poster-card">
+            <div class="poster-media">
+              <img src="https://media.istockphoto.com/id/1137781483/zh/%E7%85%A7%E7%89%87/%E9%BB%91%E4%BA%BA%E7%94%B7%E5%90%89%E4%BB%96%E6%89%8B%E5%9C%A8%E8%88%9E%E8%87%BA%E4%B8%8A%E5%94%B1%E6%AD%8C%E5%92%8C%E6%BC%94%E5%A5%8F%E9%9F%B3%E9%9F%BF%E5%90%89%E4%BB%96.jpg?s=2048x2048&w=is&k=20&c=JLDF2UtVB997TxWZOvPoPwvDG2xcA8Dmr_JTTc4xoaU="
+              alt="Arijit Singh Live in Concert">
+            </div>
+            <h3 class="poster-title">Music shows</h3>
+          </a>
+
+          <a href="pages/event-comedy.html" class="poster-card">
+            <div class="poster-media">
+              <img src="https://images.unsplash.com/photo-1785807047411-1be35bbf8b93?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="comedy shows">
+            </div>
+            <h3 class="poster-title">Comedy Shows</h3>
+          </a>
+
+          <a href="pages/event-sunburn.html" class="poster-card">
+            <div class="poster-media">
+              <img src="https://images.unsplash.com/photo-1541445976433-f466f228a409?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Festive Events">
+            </div>
+            <h3 class="poster-title">Festive Events</h3>
+          </a>
+
+          <a href="pages/event-ipl.html" class="poster-card">
+            <div class="poster-media">
+              <img src="https://plus.unsplash.com/premium_photo-1679547202671-f9dbbf466db4?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="workshop events">
+            </div>
+            <h3 class="poster-title">Workshop Events</h3>
+          </a>
+        </div>
+      </section>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="#">
+          <img src="resources/logo.png" alt="Show Adda" class="footer-logo">
+        </a>
+        <p class="copyright">&copy; 2026 Show Adda. All rights reserved.</p>
+
+      </div>
+  </footer>
+
   </body>
 </html>

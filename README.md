@@ -1,72 +1,54 @@
-# 🎬 Show Adda — Luxury Movie Ticketing Web Page
+# Show Adda
 
-**Show Adda** is a sleek, dark-themed movie discovery and ticketing web page inspired by BookMyShow. Built **100% with pure HTML5 and CSS3** (zero JavaScript), it features a luxury matte-black and metallic-gold interface, multi-language movie listings, and a fully functional CSS-only genre filter.
-
----
-
-## ✨ Key Features
-
-- **Pure HTML & CSS Architecture:** Zero JavaScript dependencies—lightweight, fast, and easy to deploy anywhere.
-- **Interactive CSS-Only Genre Filtering:** Filter movies dynamically across **6 genres** (*Action, Drama, Comedy, Thriller, Sci-Fi, Romance*) plus an *All* view using hidden `<input type="radio">` elements and CSS `:checked` + sibling (`~`) selectors.
-- **Multi-Language Movie Catalog:** Showcases cinema across **Telugu, Hindi, Tamil, Malayalam, Kannada, and English** with language badges, certifications (`U`, `UA`, `A`), ratings, and vote counts.
-- **Luxury Dark & Gold UI:** Crafted with a matte-black surface (`#0d0d0f`) and metallic-gold highlights (`#d4af37`) using CSS custom properties (`:root`).
-- **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile screens using CSS Grid and Flexbox.
+Show Adda is a dark movie and live-events showcase page built with HTML and CSS. The layout uses a matte-black and gold theme and includes a CSS-only header menu and hero slider.
 
 ---
 
-## 🎨 Color Palette
+## Features
 
-| CSS Variable | Hex Code | Usage |
-| :--- | :--- | :--- |
-| `--bg-dark` | `#0d0d0f` | Matte black main page background |
-| `--bg-card` | `#16161a` | Elevated movie card surfaces |
-| `--bg-nav` | `#0a0a0c` | Deep black header, navbar, and footer |
-| `--primary` | `#d4af37` | Metallic gold buttons, active filters, and highlights |
-| `--primary-hover` | `#e6c352` | Bright gold hover state |
-| `--text-main` | `#ffffff` | Crisp white headings and movie titles |
-| `--text-muted` | `#a1a1aa` | Soft gray metadata, genres, and subtitles |
-| `--text-on-gold` | `#0d0d0f` | High-contrast dark text inside gold buttons |
-| `--border-color` | `#27272a` | Subtle dark borders and dividers |
+- Responsive navigation with a mobile hamburger menu
+- Two-slide hero banner controlled entirely by HTML and CSS
+- Recommended movie and live-event card grids
+- Desktop, tablet, and mobile layouts
+- No JavaScript dependencies
 
 ---
 
-## 🗂️ Project Structure
+## Theme
+
+The main colors used in the interface are:
+
+- Background: `#0d0d0f`
+- Header and footer: `#0a0a0c`
+- Card background: `#16161a`
+- Gold accent: `#d4af37`
+- Hover gold: `#e6c352`
+- Muted text: `#a1a1aa`
+
+---
+
+## Project files
 
 ```text
 show-adda/
-├── index.html      # Semantic HTML5 markup, radio filter controls & movie cards
-├── styles.css      # CSS variables, dark-gold theme, responsive grid & filter logic
-└── README.md       # Project documentation
+├── application_home.html
+├── application_home.css
+├── README.md
+└── resources/
+    ├── logo.png
+    ├── user-profile-logo.png
+    ├── doomday.mp4
+    └── Rockstar Ani.jpeg
 ```
 
 ---
 
-## 🚀 How to Run Locally
+## Running locally
 
-No build tools, package managers, or local servers are required:
-
-1. **Clone or download** the repository:
-   ```bash
-   git clone https://github.com
-   ```
-2. **Navigate** into the project folder:
-   ```bash
-   cd show-adda
-   ```
-3. **Open `index.html`** directly in any modern web browser (Chrome, Firefox, Edge, Safari).
+No build tools or package manager are required. Open `application_home.html` in a modern browser.
 
 ---
 
-## 🛠️ How the CSS-Only Genre Filter Works
+## License
 
-Instead of relying on JavaScript event listeners, **Show Adda** uses native HTML form states paired with CSS selectors:
-
-1. Hidden `<input type="radio" name="genre">` elements sit above the movie grid container.
-2. Styled `<label>` pills trigger those radio buttons when clicked.
-3. CSS rules target `#filter-action:checked ~ .movie-grid .movie-card:not(.action)` to set `display: none;`, instantly filtering the grid with pure CSS.
-
----
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE). Built for educational and portfolio purposes.
+Add the project's chosen license before publishing it.
