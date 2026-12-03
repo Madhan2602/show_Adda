@@ -1,8 +1,19 @@
+
 {
   "rewrites": [
-    { "source": "/", "destination": "/application_home.html" },
-    { "source": "/movies", "destination": "/index.html" },
-    { "source": "/events", "destination": "/Events/Events.html" }
+    {
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/movies",
+      "destination": "/application_home.html"
+    },
+    {
+      "source": "/events",
+      "destination": "/Events/Events.html"
+    }
   ]
 }
+
 
