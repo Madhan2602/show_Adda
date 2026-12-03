@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Show Adda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <a href="index.html">
+      <img src="resources/logo.png" alt="Show Adda" class="logo">
+    </a>
+    <nav class="nav">
+      <p><a href="index.html">Home</a></p>
+      <p><a href="#movies">Movies</a></p>
+      <p><a href="Events\Events.html">Live Events</a></p>
+      <a href="profile.html">
+        <img src="resources/user-profile-logo.png" alt="Profile" class="user-profile-logo">
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="hero-tag">HYDERABAD</p>
+          <h1>Experience Cinema in <span>Pure Luxury</span></h1>
+          <p class="hero-desc">Book IMAX, Dolby Atmos, and VIP recliner tickets across Telugu, Hindi, Tamil, Malayalam,
+            Kannada, and English movies.</p>
+          <a href="#movies" class="btn-gold">Explore Movies</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <p class="stat-title">4K Laser</p>
+            <p class="stat-sub">Dolby Atmos</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-title">6 Languages</p>
+            <p class="stat-sub">Now Showing</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-title">Recliners</p>
+            <p class="stat-sub">VIP Seating</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="movies-section" id="movies">
+      <div class="container">
+        <input type="radio" name="genre" id="all" class="filter-radio" checked>
+        <input type="radio" name="genre" id="action" class="filter-radio">
+        <input type="radio" name="genre" id="drama" class="filter-radio">
+        <input type="radio" name="genre" id="comedy" class="filter-radio">
+        <input type="radio" name="genre" id="thriller" class="filter-radio">
+        <input type="radio" name="genre" id="scifi" class="filter-radio">
+        <input type="radio" name="genre" id="romance" class="filter-radio">
+
+        <div class="section-top">
+          <div>
+            <h2>Recommended Movies</h2>
+            <p class="subtitle">Now showing in Hyderabad</p>
+          </div>
+          <div class="filter-bar">
+            <label for="all" class="pill">All</label>
+            <label for="action" class="pill">Action</label>
+            <label for="drama" class="pill">Drama</label>
+            <label for="comedy" class="pill">Comedy</label>
+            <label for="thriller" class="pill">Thriller</label>
+            <label for="scifi" class="pill">Sci-Fi</label>
+            <label for="romance" class="pill">Romance</label>
+          </div>
+        </div>
+
+        <div class="movie-grid">
+          <a href="#rrr" class="movie-card genre-action genre-drama">
+            <div class="poster-box">
+              <img src="https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg" alt="RRR poster">
+              <div class="rating-bar">
+                <span class="star">★</span>
+                <span class="score">9.1/10</span>
+                <span class="votes">420K Votes</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>RRR</h3>
+              <div class="badges">
+                <span class="lang">Telugu</span>
+                <span class="cert">UA</span>
+              </div>
+              <p class="genres">Action • Drama</p>
+            </div>
+          </a>
+
+          <a href="#jawan" class="movie-card genre-action genre-thriller">
+            <div class="poster-box">
+              <img src="https://upload.wikimedia.org/wikipedia/en/3/39/Jawan_film_poster.jpg" alt="Jawan poster">
+              <div class="rating-bar">
+                <span class="star">★</span>
+                <span class="score">8.4/10</span>
+                <span class="votes">385K Votes</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>Jawan</h3>
+              <div class="badges">
+                <span class="lang">Hindi</span>
+                <span class="cert">UA</span>
+              </div>
+              <p class="genres">Action • Thriller</p>
+            </div>
+          </a>
+
+          <a href="#vikram" class="movie-card genre-action genre-thriller">
+            <div class="poster-box">
+              <img src="https://upload.wikimedia.org/wikipedia/en/9/93/Vikram_2022_poster.jpg" alt="Vikram poster">
+              <div class="rating-bar">
+                <span class="star">★</span>
+                <span class="score">9.0/10</span>
+                <span class="votes">310K Votes</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>Vikram</h3>
+              <div class="badges">
+                <span class="lang">Tamil</span>
+                <span class="cert">UA</span>
+              </div>
+              <p class="genres">Action • Thriller</p>
+            </div>
+          </a>
+
+          <a href="#manjummel" class="movie-card genre-thriller genre-drama">
+            <div class="poster-box">
+              <img src="https://upload.wikimedia.org/wikipedia/en/9/99/Manjummel_Boys_poster.jpg"
+                alt="Manjummel Boys poster">
+              <div class="rating-bar">
+                <span class="star">★</span>
+                <span class="score">9.2/10</span>
+                <span class="votes">195K Votes</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>Manjummel Boys</h3>
+              <div class="badges">
+                <span class="lang">Malayalam</span>
+                <span class="cert">U</span>
+              </div>
+              <p class="genres">Thriller • Drama</p>
+            </div>
+          </a>
+
+          <a href="#kantara" class="movie-card genre-action genre-drama">
+            <div class="poster-box">
+              <img src="https://upload.wikimedia.org/wikipedia/en/8/84/Kantara_poster.jpeg" alt="Kantara poster">
+              <div class="rating-bar">
+                <span class="star">★</span>
+                <span class="score">9.3/10</span>
+                <span class="votes">340K Votes</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>Kantara</h3>
+              <div class="badges">
+                <span class="lang">Kannada</span>
+                <span class="cert">UA</span>
+              </div>
+              <p class="genres">Action • Drama</p>
+            </div>
+          </a>
+
+          <a href="#interstellar" class="movie-card genre-scifi genre-drama">
+            <div class="poster-box">
+              <img src="https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg"
+                alt="Interstellar poster">
+              <div class="rating-bar">
+                <span class="star">★</span>
+                <span class="score">9.4/10</span>
+                <span class="votes">610K Votes</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>Interstellar</h3>
+              <div class="badges">
+                <span class="lang">English</span>
+                <span class="cert">UA</span>
+              </div>
+              <p class="genres">Sci-Fi • Drama</p>
+            </div>
+          </a>
+
+          <a href="#3idiots" class="movie-card genre-comedy genre-drama">
+            <div class="poster-box">
+              <img src="https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg" alt="3 Idiots poster">
+              <div class="rating-bar">
+                <span class="star">★</span>
+                <span class="score">9.2/10</span>
+                <span class="votes">520K Votes</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>3 Idiots</h3>
+              <div class="badges">
+                <span class="lang">Hindi</span>
+                <span class="cert">UA</span>
+              </div>
+              <p class="genres">Comedy • Drama</p>
+            </div>
+          </a>
+
+          <a href="#sitaramam" class="movie-card genre-romance genre-drama">
+            <div class="poster-box">
+              <img src="https://upload.wikimedia.org/wikipedia/en/1/1d/Sita_Ramam.jpg" alt="Sita Ramam poster">
+              <div class="rating-bar">
+                <span class="star">★</span>
+                <span class="score">9.1/10</span>
+                <span class="votes">230K Votes</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>Sita Ramam</h3>
+              <div class="badges">
+                <span class="lang">Telugu</span>
+                <span class="cert">U</span>
+              </div>
+              <p class="genres">Romance • Drama</p>
+            </div>
+          </a>
+
+          <a href="#doomsday" class="movie-card genre-action genre-scifi">
+            <div class="poster-box">
+              <img src="https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg"
+                alt="Avengers: Doomsday poster">
+              <div class="rating-bar">
+                <span class="star">★</span>
+                <span class="score">9.0/10</span>
+                <span class="votes">180K Votes</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <h3>Avengers: Doomsday</h3>
+              <div class="badges">
+                <span class="lang">English</span>
+                <span class="cert">UA</span>
+              </div>
+              <p class="genres">Action • Sci-Fi</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div id="rrr" class="modal">
+      <a href="#movies" class="modal-bg"></a>
+      <div class="modal-box">
+        <a href="#movies" class="close-btn">&times;</a>
+        <img src="https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg" alt="RRR" class="modal-poster">
+        <div class="modal-details">
+          <div class="badges">
+            <span class="lang">Telugu</span>
+            <span class="cert">UA Certified</span>
+            <span class="modal-score"><span class="star">★</span> 9.1/10 (420K Votes)</span>
+          </div>
+          <h2>RRR</h2>
+          <p class="movie-meta">3h 07m • Action, Drama • Director: S. S. Rajamouli</p>
+          <h4>Cast</h4>
+          <ul class="cast">
+            <li>N. T. Rama Rao Jr.</li>
+            <li>Ram Charan</li>
+            <li>Alia Bhatt</li>
+            <li>Ajay Devgn</li>
+          </ul>
+          <div class="modal-btns">
+            <a href="theatres.html" class="book-btn">🎟 Book Now</a>
+            <a href="#movies" class="back-btn">Back</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="jawan" class="modal">
+      <a href="#movies" class="modal-bg"></a>
+      <div class="modal-box">
+        <a href="#movies" class="close-btn">&times;</a>
+        <img src="https://upload.wikimedia.org/wikipedia/en/3/39/Jawan_film_poster.jpg" alt="Jawan"
+          class="modal-poster">
+        <div class="modal-details">
+          <div class="badges">
+            <span class="lang">Hindi</span>
+            <span class="cert">UA Certified</span>
+            <span class="modal-score"><span class="star">★</span> 8.4/10 (385K Votes)</span>
+          </div>
+          <h2>Jawan</h2>
+          <p class="movie-meta">2h 49m • Action, Thriller • Director: Atlee</p>
+          <h4>Cast</h4>
+          <ul class="cast">
+            <li>Shah Rukh Khan</li>
+            <li>Nayanthara</li>
+            <li>Vijay Sethupathi</li>
+            <li>Deepika Padukone</li>
+          </ul>
+          <div class="modal-btns">
+            <a href="theatres.html" class="book-btn">🎟 Book Now</a>
+            <a href="#movies" class="back-btn">Back</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="vikram" class="modal">
+      <a href="#movies" class="modal-bg"></a>
+      <div class="modal-box">
+        <a href="#movies" class="close-btn">&times;</a>
+        <img src="https://upload.wikimedia.org/wikipedia/en/9/93/Vikram_2022_poster.jpg" alt="Vikram"
+          class="modal-poster">
+        <div class="modal-details">
+          <div class="badges">
+            <span class="lang">Tamil</span>
+            <span class="cert">UA Certified</span>
+            <span class="modal-score"><span class="star">★</span> 9.0/10 (310K Votes)</span>
+          </div>
+          <h2>Vikram</h2>
+          <p class="movie-meta">2h 55m • Action, Thriller • Director: Lokesh Kanagaraj</p>
+          <h4>Cast</h4>
+          <ul class="cast">
+            <li>Kamal Haasan</li>
+            <li>Vijay Sethupathi</li>
+            <li>Fahadh Faasil</li>
+            <li>Narain</li>
+          </ul>
+          <div class="modal-btns">
+            <a href="theatres.html" class="book-btn">🎟 Book Now</a>
+            <a href="#movies" class="back-btn">Back</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="manjummel" class="modal">
+      <a href="#movies" class="modal-bg"></a>
+      <div class="modal-box">
+        <a href="#movies" class="close-btn">&times;</a>
+        <img src="https://upload.wikimedia.org/wikipedia/en/9/99/Manjummel_Boys_poster.jpg" alt="Manjummel Boys"
+          class="modal-poster">
+        <div class="modal-details">
+          <div class="badges">
+            <span class="lang">Malayalam</span>
+            <span class="cert">U Certified</span>
+            <span class="modal-score"><span class="star">★</span> 9.2/10 (195K Votes)</span>
+          </div>
+          <h2>Manjummel Boys</h2>
+          <p class="movie-meta">2h 15m • Thriller, Drama • Director: Chidambaram</p>
+          <h4>Cast</h4>
+          <ul class="cast">
+            <li>Soubin Shahir</li>
+            <li>Sreenath Bhasi</li>
+            <li>Balu Varghese</li>
+            <li>Ganapathi</li>
+          </ul>
+          <div class="modal-btns">
+            <a href="theatres.html" class="book-btn">🎟 Book Now</a>
+            <a href="#movies" class="back-btn">Back</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="kantara" class="modal">
+      <a href="#movies" class="modal-bg"></a>
+      <div class="modal-box">
+        <a href="#movies" class="close-btn">&times;</a>
+        <img src="https://upload.wikimedia.org/wikipedia/en/8/84/Kantara_poster.jpeg" alt="Kantara"
+          class="modal-poster">
+        <div class="modal-details">
+          <div class="badges">
+            <span class="lang">Kannada</span>
+            <span class="cert">UA Certified</span>
+            <span class="modal-score"><span class="star">★</span> 9.3/10 (340K Votes)</span>
+          </div>
+          <h2>Kantara</h2>
+          <p class="movie-meta">2h 28m • Action, Drama • Director: Rishab Shetty</p>
+          <h4>Cast</h4>
+          <ul class="cast">
+            <li>Rishab Shetty</li>
+            <li>Sapthami Gowda</li>
+            <li>Kishore</li>
+            <li>Achyuth Kumar</li>
+          </ul>
+          <div class="modal-btns">
+            <a href="theatres.html" class="book-btn">🎟 Book Now</a>
+            <a href="#movies" class="back-btn">Back</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="interstellar" class="modal">
+      <a href="#movies" class="modal-bg"></a>
+      <div class="modal-box">
+        <a href="#movies" class="close-btn">&times;</a>
+        <img src="https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg" alt="Interstellar"
+          class="modal-poster">
+        <div class="modal-details">
+          <div class="badges">
+            <span class="lang">English</span>
+            <span class="cert">UA Certified</span>
+            <span class="modal-score"><span class="star">★</span> 9.4/10 (610K Votes)</span>
+          </div>
+          <h2>Interstellar</h2>
+          <p class="movie-meta">2h 49m • Sci-Fi, Drama • Director: Christopher Nolan</p>
+          <h4>Cast</h4>
+          <ul class="cast">
+            <li>Matthew McConaughey</li>
+            <li>Anne Hathaway</li>
+            <li>Jessica Chastain</li>
+            <li>Michael Caine</li>
+          </ul>
+          <div class="modal-btns">
+            <a href="theatres.html" class="book-btn">🎟 Book Now</a>
+            <a href="#movies" class="back-btn">Back</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="3idiots" class="modal">
+      <a href="#movies" class="modal-bg"></a>
+      <div class="modal-box">
+        <a href="#movies" class="close-btn">&times;</a>
+        <img src="https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg" alt="3 Idiots"
+          class="modal-poster">
+        <div class="modal-details">
+          <div class="badges">
+            <span class="lang">Hindi</span>
+            <span class="cert">UA Certified</span>
+            <span class="modal-score"><span class="star">★</span> 9.2/10 (520K Votes)</span>
+          </div>
+          <h2>3 Idiots</h2>
+          <p class="movie-meta">2h 50m • Comedy, Drama • Director: Rajkumar Hirani</p>
+          <h4>Cast</h4>
+          <ul class="cast">
+            <li>Aamir Khan</li>
+            <li>R. Madhavan</li>
+            <li>Sharman Joshi</li>
+            <li>Kareena Kapoor</li>
+          </ul>
+          <div class="modal-btns">
+            <a href="theatres.html" class="book-btn">🎟 Book Now</a>
+            <a href="#movies" class="back-btn">Back</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="sitaramam" class="modal">
+      <a href="#movies" class="modal-bg"></a>
+      <div class="modal-box">
+        <a href="#movies" class="close-btn">&times;</a>
+        <img src="https://upload.wikimedia.org/wikipedia/en/1/1d/Sita_Ramam.jpg" alt="Sita Ramam" class="modal-poster">
+        <div class="modal-details">
+          <div class="badges">
+            <span class="lang">Telugu</span>
+            <span class="cert">U Certified</span>
+            <span class="modal-score"><span class="star">★</span> 9.1/10 (230K Votes)</span>
+          </div>
+          <h2>Sita Ramam</h2>
+          <p class="movie-meta">2h 43m • Romance, Drama • Director: Hanu Raghavapudi</p>
+          <h4>Cast</h4>
+          <ul class="cast">
+            <li>Dulquer Salmaan</li>
+            <li>Mrunal Thakur</li>
+            <li>Rashmika Mandanna</li>
+            <li>Sumanth</li>
+          </ul>
+          <div class="modal-btns">
+            <a href="theatres.html" class="book-btn">🎟 Book Now</a>
+            <a href="#movies" class="back-btn">Back</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="doomsday" class="modal">
+      <a href="#movies" class="modal-bg"></a>
+      <div class="modal-box">
+        <a href="#movies" class="close-btn">&times;</a>
+        <img src="https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg" alt="Avengers: Doomsday"
+          class="modal-poster">
+        <div class="modal-details">
+          <div class="badges">
+            <span class="lang">English</span>
+            <span class="cert">UA Certified</span>
+            <span class="modal-score"><span class="star">★</span> 9.0/10 (180K Votes)</span>
+          </div>
+          <h2>Avengers: Doomsday</h2>
+          <p class="movie-meta">Action, Sci-Fi • Directors: Anthony &amp; Joe Russo</p>
+          <h4>Cast</h4>
+          <ul class="cast">
+            <li>Robert Downey Jr.</li>
+            <li>Chris Evans</li>
+            <li>Chris Hemsworth</li>
+            <li>Pedro Pascal</li>
+          </ul>
+          <div class="modal-btns">
+            <a href="theatres.html" class="book-btn">🎟 Book Now</a>
+            <a href="#movies" class="back-btn">Back</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="index.html">
+        <img src="resources/logo.png" alt="Show Adda" class="footer-logo">
+      </a>
+      <p class="copyright">&copy; 2026 Show Adda. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#movies">Movies</a></li>
+        <li><a href="#">Live Events</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
+</html>
