@@ -1,68 +1,56 @@
-:root {
-  --bg-dark: #0d0d0f;        
-  --bg-card: #16161a;       
-  --bg-nav: #0a0a0c;        
-  --primary: #d4af37;        
-  --primary-hover: #e6c352;  
-  --text-main: #ffffff;      
-  --text-muted: #a1a1aa;     
-  --text-on-gold: #0d0d0f;   
-  --border-color: #27272a;   
-  --radius: 8px;
-  --max-width: 1200px;
-}
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, sans-serif;
-    font-size: 20px;
 }
 
 body {
-    background-color: var(--bg-dark);
-    color: var(--text-main);
+    background-color: #0d0d0f;
+    color: #ffffff;
 }
 
 .container {
     width: 100%;
     max-width: 450px;
     margin: auto;
-    background-color: var(--bg-card);
+    background-color: #16161a;
 }
+
 .header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 15px 20px;
-    background-color: var(--bg-nav);
+    background-color: #0a0a0c;
 }
 
 .header h2 {
     font-size: 24px;
-    color: var(--text-main);
+    color: #ffffff;
 }
 
 .header p {
-    color: var(--text-muted);
+    color: #a1a1aa;
     margin-top: 8px;
 }
 
 .profile-icon {
     width: 50px;
     height: 50px;
-    border: 1px solid var(--primary);
-    color: var(--primary);
+    border: 1px solid #d4af37;
+    color: #d4af37;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 25px;
 }
+
 .whatsapp {
-    background-color: var(--bg-nav);
-    color: var(--text-main);
+    background-color: #0a0a0c;
+    color: #ffffff;
     padding: 15px 20px;
     display: flex;
     align-items: center;
@@ -80,16 +68,17 @@ body {
 
 .whatsapp small {
     font-size: 14px;
-    color: var(--text-muted);
+    color: #a1a1aa;
 }
+
 .item {
     display: flex;
     align-items: center;
     padding: 17px 20px;
     min-height: 75px;
-    border-bottom: 1px solid var(--border-color);
+    border-bottom: 1px solid #27272a;
     gap: 20px;
-    color: var(--text-main);
+    color: #ffffff;
     font-size: 17px;
 }
 
@@ -97,7 +86,7 @@ body {
     width: 25px;
     font-size: 23px;
     text-align: center;
-    color: var(--primary);
+    color: #d4af37;
 }
 
 .item div {
@@ -106,23 +95,23 @@ body {
 
 .item small {
     display: block;
-    color: var(--text-muted);
+    color: #a1a1aa;
     font-size: 14px;
     margin-top: 5px;
 }
 
 .arrow {
     font-size: 24px;
-    color: var(--text-muted);
+    color: #a1a1aa;
 }
 
 .rewards {
-    background-color: var(--bg-nav);
+    background-color: #0a0a0c;
 }
 
 .tag {
-    background-color: var(--primary);
-    color: var(--text-on-gold);
+    background-color: #d4af37;
+    color: #0d0d0f;
     padding: 5px;
     border-radius: 5px;
     font-size: 12px;
@@ -135,19 +124,20 @@ body {
 .logout button {
     width: 100%;
     padding: 17px;
-    background-color: var(--primary);
-    color: var(--text-on-gold);
-    border: 1px solid var(--primary);
+    background-color: #d4af37;
+    color: #0d0d0f;
+    border: 1px solid #d4af37;
     border-radius: 10px;
     font-size: 18px;
     cursor: pointer;
 }
 
 .logout button:hover {
-    background-color: var(--primary-hover);
-    border-color: var(--primary-hover);
-    color: var(--text-on-gold);
+    background-color: #e6c352;
+    border-color: #e6c352;
+    color: #0d0d0f;
 }
+
 @media (max-width: 450px) {
     .container {
         width: 100%;
