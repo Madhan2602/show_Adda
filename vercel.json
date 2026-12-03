@@ -3,11 +3,11 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/index.html"
+      "destination": "/application_home.html"
     },
     {
       "source": "/movies",
-      "destination": "/application_home.html"
+      "destination": "/index.html"
     },
     {
       "source": "/events",
@@ -15,5 +15,6 @@
     }
   ]
 }
+
 
 
