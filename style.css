@@ -529,25 +529,30 @@ img {
   color: #d4af37;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 992px) {
   .movie-grid {
     grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
   }
 }
 
 @media (max-width: 768px) {
   .header {
-    flex-wrap: wrap;
-    gap: 12px;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
   }
 
   .logo {
-    width: 160px;
+    width: 120px;
+    flex-shrink: 0;
   }
 
   .nav {
     margin-right: 0;
-    gap: 14px;
+    gap: 10px;
+    font-size: 0.85rem;
   }
 
   .hero-stats {
@@ -574,7 +579,12 @@ img {
 
 @media (max-width: 480px) {
   .logo {
-    width: 140px;
+    width: 105px;
+  }
+
+  .nav {
+    gap: 8px;
+    font-size: 0.78rem;
   }
 
   .hero-text h1 {
@@ -586,6 +596,7 @@ img {
   }
 
   .movie-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
   }
 }
